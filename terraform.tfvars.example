@@ -1,0 +1,4 @@
+# Copia este ficheiro para `terraform.tfvars` e preenche com um valor real.
+# O terraform.tfvars real é ignorado pelo .gitignore e NUNCA deve ser commitado.
+
+admin_password = "CHANGE_ME_use_a_strong_password"
